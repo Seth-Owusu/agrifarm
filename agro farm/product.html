@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product | AGRI FARM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="store.js" defer></script>
+    <script src="product.js" defer></script>
+</head>
+<body>
+    <main class="product-page">
+        <header class="product-page__header">
+            <a class="product-page__back" href="index.html#products">Back to products</a>
+            <a href="index.html#home" class="product-page__brand">AGRI FARM</a>
+        </header>
+        <section class="product-detail" data-product-detail aria-labelledby="product-name" hidden>
+            <div class="product-detail__image-wrap">
+                <img class="product-detail__image" data-product-image alt="">
+            </div>
+            <div class="product-detail__info">
+                <h1 id="product-name" data-product-name></h1>
+                <p class="product-detail__description" data-product-description></p>
+                <p class="product-detail__price" data-product-price></p>
+                <div class="product-detail__actions">
+                    <button class="button" type="button" data-add-product-to="cart">Add to Cart</button>
+                    <button class="button button--secondary" type="button" data-add-product-to="watchlist">Add to Watchlist</button>
+                </div>
+            </div>
+        </section>
+        <section class="product-detail__error" data-product-error hidden>
+            <h1>Product not found</h1>
+            <p>Return to the product list and choose a product to view its details.</p>
+            <a class="button" href="index.html#products">Back to products</a>
+        </section>
+        <p class="visually-hidden" role="status" aria-live="polite" data-product-status></p>
+    </main>
+</body>
+</html>

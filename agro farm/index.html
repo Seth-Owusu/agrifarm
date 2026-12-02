@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGRI FARM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="store.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main>
+        <div data-storefront>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <img class="hero__image" src="image/farm image.jpg" alt="A farm landscape">
+            <header class="hero__header">
+                <h1>AGRI FARM</h1>
+                <div class="hero__actions">
+                    <button class="button" type="button" data-open-list="cart">Cart</button>
+                    <button class="button button--secondary" type="button" data-open-list="watchlist">Watchlist</button>
+                </div>
+            </header>
+            <div class="hero__content">
+                <div class="hero__copy">
+                    <h2 id="hero-title">From Our Farm to Your Table.</h2>
+                    <p>Freshness, quality, and sustainability in every harvest.</p>
+                </div>
+                <a class="button hero__button" href="#products">Explore Our Farm</a>
+            </div>
+        </section>
+        <section class="products" id="products" aria-labelledby="products-title">
+            <h2 id="products-title">Our Products</h2>
+            <div class="products__grid">
+                <article class="product-card" data-product-id="carrots" data-product-name="Carrots" data-product-price="GH₵25.00 / kg" data-unit-price="25">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/carrot.png" alt="Fresh carrots" loading="lazy" decoding="async">
+                        <h3>Carrots</h3>
+                        <p>Sold by the kilogram.</p>
+                        <p class="product-card__price">GH₵25.00 <span>/ kg</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="eggs" data-product-name="Eggs" data-product-price="GH₵3.00 / egg" data-unit-price="3">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/egg.png" alt="Farm-fresh egg" loading="lazy" decoding="async">
+                        <h3>Eggs</h3>
+                        <p>Sold individually.</p>
+                        <p class="product-card__price">GH₵3.00 <span>/ egg</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="maize" data-product-name="Maize" data-product-price="GH₵5.00 / cob" data-unit-price="5">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/maize.png" alt="Fresh maize" loading="lazy" decoding="async">
+                        <h3>Maize</h3>
+                        <p>Sold by the cob.</p>
+                        <p class="product-card__price">GH₵5.00 <span>/ cob</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="mangoes" data-product-name="Mangoes" data-product-price="GH₵8.00 / fruit" data-unit-price="8">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/mango.png" alt="Ripe mangoes" loading="lazy" decoding="async">
+                        <h3>Mangoes</h3>
+                        <p>Sold individually.</p>
+                        <p class="product-card__price">GH₵8.00 <span>/ fruit</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="pawpaw" data-product-name="Pawpaw" data-product-price="GH₵18.00 / fruit" data-unit-price="18">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/pawpaw.png" alt="Fresh pawpaw" loading="lazy" decoding="async">
+                        <h3>Pawpaw</h3>
+                        <p>Sold individually.</p>
+                        <p class="product-card__price">GH₵18.00 <span>/ fruit</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="pineapple" data-product-name="Pineapple" data-product-price="GH₵20.00 / fruit" data-unit-price="20">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/pineapple.png" alt="Fresh pineapple" loading="lazy" decoding="async">
+                        <h3>Pineapple</h3>
+                        <p>Sold individually.</p>
+                        <p class="product-card__price">GH₵20.00 <span>/ fruit</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="plantain" data-product-name="Plantain" data-product-price="GH₵25.00 / bunch" data-unit-price="25">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/plantain.png" alt="Fresh plantain" loading="lazy" decoding="async">
+                        <h3>Plantain</h3>
+                        <p>Sold by the bunch.</p>
+                        <p class="product-card__price">GH₵25.00 <span>/ bunch</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="tomatoes" data-product-name="Tomatoes" data-product-price="GH₵30.00 / kg" data-unit-price="30">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/tomato.png" alt="Ripe tomatoes" loading="lazy" decoding="async">
+                        <h3>Tomatoes</h3>
+                        <p>Sold by the kilogram.</p>
+                        <p class="product-card__price">GH₵30.00 <span>/ kg</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="watermelon" data-product-name="Watermelon" data-product-price="GH₵35.00 / fruit" data-unit-price="35">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/watermelon.png" alt="Fresh watermelon" loading="lazy" decoding="async">
+                        <h3>Watermelon</h3>
+                        <p>Sold individually.</p>
+                        <p class="product-card__price">GH₵35.00 <span>/ fruit</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+                <article class="product-card" data-product-id="yam" data-product-name="Yam" data-product-price="GH₵20.00 / kg" data-unit-price="20">
+                    <a class="product-card__details" href="product.html" data-product-link>
+                        <img class="product-card__image" src="image/yam.png" alt="Fresh yam" loading="lazy" decoding="async">
+                        <h3>Yam</h3>
+                        <p>Sold by the kilogram.</p>
+                        <p class="product-card__price">GH₵20.00 <span>/ kg</span></p>
+                    </a>
+                    <div class="product-card__actions">
+                        <button class="product-card__button" type="button" data-add-to="cart">Add to Cart</button>
+                        <button class="product-card__button product-card__button--secondary" type="button" data-add-to="watchlist">Add to Watchlist</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        </div>
+        <section class="checkout" data-checkout-view aria-labelledby="checkout-title" hidden>
+            <header class="checkout__header">
+                <p class="site-footer__brand">AGRI FARM</p>
+                <button class="button button--secondary" type="button" data-back-to-store>Back to products</button>
+            </header>
+            <div class="checkout__layout">
+                <section class="checkout__form-panel">
+                    <h1 id="checkout-title">Buyer details</h1>
+                    <p>Enter your contact and delivery information.</p>
+                    <form class="buyer-form" data-buyer-form>
+                        <div class="form-field">
+                            <label for="buyer-name">Full name</label>
+                            <input id="buyer-name" name="buyer-name" type="text" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="buyer-phone">Phone number</label>
+                            <input id="buyer-phone" name="buyer-phone" type="tel" autocomplete="tel" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="buyer-address">Delivery address</label>
+                            <textarea id="buyer-address" name="buyer-address" autocomplete="street-address" rows="3" required></textarea>
+                        </div>
+                        <button class="button checkout__submit" type="submit">Review order</button>
+                    </form>
+                    <div class="checkout__confirmation" data-order-confirmation hidden role="status" aria-live="polite">
+                        <h2>Order details ready</h2>
+                        <p data-order-confirmation-message></p>
+                        <button class="button button--secondary" type="button" data-back-to-store>Return to farm</button>
+                    </div>
+                </section>
+                <aside class="checkout__summary" aria-labelledby="checkout-summary-title">
+                    <h2 id="checkout-summary-title">Order summary</h2>
+                    <ul data-checkout-items></ul>
+                    <p class="checkout__total"><span>Total</span><strong data-checkout-total>GH₵0.00</strong></p>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer__about">
+            <a class="site-footer__brand" href="#home">AGRI FARM</a>
+            <p>Vegetables, fruit, eggs, and farm staples.</p>
+        </div>
+        <div class="site-footer__info">
+            <h2>Farm to table</h2>
+            <p>Shop produce including carrots, tomatoes, yam, and fruit.</p>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer navigation">
+            <h2>Explore</h2>
+            <a href="#products">Our Products</a>
+            <a href="#home">Back to top</a>
+        </nav>
+    </footer>
+    <dialog class="list-dialog" aria-labelledby="list-dialog-title">
+        <div class="list-dialog__header">
+            <h2 id="list-dialog-title">Cart</h2>
+            <button class="list-dialog__close" type="button" data-close-dialog>Close</button>
+        </div>
+        <p class="list-dialog__empty" data-list-empty>No items yet.</p>
+        <ul class="list-dialog__items" data-list-items></ul>
+        <div class="list-dialog__summary" data-cart-summary hidden>
+            <p><span>Cart total</span><strong data-cart-total>GH₵0.00</strong></p>
+            <button class="product-card__button" type="button" data-proceed-checkout disabled>Continue to checkout</button>
+        </div>
+    </dialog>
+    <p class="visually-hidden" role="status" aria-live="polite" data-status></p>
+</body>
+</html>
